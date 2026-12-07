@@ -3,7 +3,7 @@
     "use_route_short_name_for_route_id": true,
     "default_route_long_name_enabled": true,
     "direction_finder_enabled": true,
-    "direction_headsign_cleaners": [
+    "direction_headsign_cleaners_not": [
         {
             "comment": "Remove all before last ' - ' or ' > '",
             "regex": "(^.* - |^.* > )"
@@ -18,10 +18,25 @@
             "comment": "Keep 'city: location' (city more important when different than direction)"
         }
     ],
-     "trip_headsign_cleaners": [
+     "trip_headsign_cleaners_not": [
         {
-            "comment": "Remove all after the first ' - ' or ' > '", "regex": "( - .*$| > .*$)"
+            "comment": "Remove all after the first ' - ' or ' > '",
+            "regex": "( - .*$| > .*$)"
             
+        }
+    ],
+    "stop_id_not_supported_configs": [
+        {
+            "original_stop_id": "8217849A",
+            "stop_id_int": 108217849
+        },
+        {
+            "original_stop_id": "8217849B",
+            "stop_id_int": 208217849
+        },
+        {
+            "original_stop_id": "8207480A",
+            "stop_id_int": 108207480
         }
     ],
     "stop_name_cleaners": [
